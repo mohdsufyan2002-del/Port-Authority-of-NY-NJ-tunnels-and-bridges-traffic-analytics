@@ -1,0 +1,181 @@
+FAC_G2,DIRECTION,MONTH_START,Freeflow,Avg_Speed
+Bayonne,Eastbound (into NY),2025-03-01,44.9,46.9
+Bayonne,Westbound,2025-03-01,45.0,48.4
+Goethals,Eastbound (into NY),2025-03-01,44.9,44.6
+Goethals,Westbound,2025-03-01,44.9,47.9
+GWB,Eastbound (into NY),2025-03-01,46.1,30.5
+GWB,Westbound,2025-03-01,45.9,32.2
+Holland,Eastbound (into NY),2025-03-01,34.9,30.5
+Holland,Westbound,2025-03-01,32.0,24.2
+Lincoln,Eastbound (into NY),2025-03-01,32.9,20.2
+Lincoln,Westbound,2025-03-01,40.0,25.8
+Outerbridge,Eastbound (into NY),2025-03-01,47.9,49.0
+Outerbridge,Westbound,2025-03-01,44.9,46.7
+Bayonne,Eastbound (into NY),2025-02-01,44.9,47.2
+Bayonne,Westbound,2025-02-01,45.0,48.5
+Goethals,Eastbound (into NY),2025-02-01,44.9,45.5
+Goethals,Westbound,2025-02-01,44.9,46.2
+GWB,Eastbound (into NY),2025-02-01,46.1,25.4
+GWB,Westbound,2025-02-01,45.9,32.2
+Holland,Eastbound (into NY),2025-02-01,34.9,31.1
+Holland,Westbound,2025-02-01,32.0,25.1
+Lincoln,Eastbound (into NY),2025-02-01,32.9,21.5
+Lincoln,Westbound,2025-02-01,40.0,27.2
+Outerbridge,Eastbound (into NY),2025-02-01,47.9,49.1
+Outerbridge,Westbound,2025-02-01,44.9,46.8
+Bayonne,Eastbound (into NY),2025-01-01,44.9,47.3
+Bayonne,Westbound,2025-01-01,45.0,48.6
+Goethals,Eastbound (into NY),2025-01-01,44.9,49.0
+Goethals,Westbound,2025-01-01,44.9,47.4
+GWB,Eastbound (into NY),2025-01-01,46.1,30.0
+GWB,Westbound,2025-01-01,45.9,32.8
+Holland,Eastbound (into NY),2025-01-01,34.9,33.6
+Holland,Westbound,2025-01-01,32.0,26.3
+Lincoln,Eastbound (into NY),2025-01-01,32.9,23.4
+Lincoln,Westbound,2025-01-01,40.0,28.4
+Outerbridge,Eastbound (into NY),2025-01-01,47.9,49.5
+Outerbridge,Westbound,2025-01-01,44.9,47.2
+Bayonne,Westbound,2024-11-01,45.0,48.8
+Bayonne,Eastbound (into NY),2024-11-01,44.9,47.4
+Goethals,Westbound,2024-11-01,44.9,46.5
+Goethals,Eastbound (into NY),2024-11-01,44.9,39.4
+GWB,Westbound,2024-11-01,45.9,31.8
+GWB,Eastbound (into NY),2024-11-01,46.1,21.5
+Holland,Westbound,2024-11-01,32.0,21.6
+Holland,Eastbound (into NY),2024-11-01,34.9,26.0
+Lincoln,Westbound,2024-11-01,40.0,24.1
+Lincoln,Eastbound (into NY),2024-11-01,32.9,15.7
+Outerbridge,Westbound,2024-11-01,44.9,45.7
+Outerbridge,Eastbound (into NY),2024-11-01,47.9,47.5
+Bayonne,Westbound,2024-10-01,45.0,49.0
+Bayonne,Eastbound (into NY),2024-10-01,44.9,46.8
+Goethals,Westbound,2024-10-01,44.9,47.1
+Goethals,Eastbound (into NY),2024-10-01,44.9,42.4
+GWB,Westbound,2024-10-01,45.9,31.7
+GWB,Eastbound (into NY),2024-10-01,46.1,21.3
+Holland,Westbound,2024-10-01,32.0,22.0
+Holland,Eastbound (into NY),2024-10-01,34.9,26.5
+Lincoln,Westbound,2024-10-01,40.0,24.1
+Lincoln,Eastbound (into NY),2024-10-01,32.9,15.8
+Outerbridge,Westbound,2024-10-01,44.9,46.7
+Outerbridge,Eastbound (into NY),2024-10-01,47.9,48.0
+Bayonne,Westbound,2024-09-01,45.0,48.9
+Bayonne,Eastbound (into NY),2024-09-01,44.9,47.8
+Goethals,Westbound,2024-09-01,44.9,46.9
+Goethals,Eastbound (into NY),2024-09-01,44.9,38.0
+GWB,Westbound,2024-09-01,45.9,31.4
+GWB,Eastbound (into NY),2024-09-01,46.1,21.1
+Holland,Westbound,2024-09-01,32.0,21.8
+Holland,Eastbound (into NY),2024-09-01,34.9,24.5
+Lincoln,Westbound,2024-09-01,40.0,23.7
+Lincoln,Eastbound (into NY),2024-09-01,32.9,15.4
+Outerbridge,Westbound,2024-09-01,44.9,46.2
+Outerbridge,Eastbound (into NY),2024-09-01,47.9,47.5
+Bayonne,Westbound,2024-08-01,45.0,48.5
+Bayonne,Eastbound (into NY),2024-08-01,44.9,46.0
+Goethals,Westbound,2024-08-01,44.9,46.6
+Goethals,Eastbound (into NY),2024-08-01,44.9,41.8
+GWB,Westbound,2024-08-01,45.9,30.0
+GWB,Eastbound (into NY),2024-08-01,46.1,18.7
+Holland,Westbound,2024-08-01,32.0,20.8
+Holland,Eastbound (into NY),2024-08-01,34.9,25.8
+Lincoln,Westbound,2024-08-01,40.0,22.6
+Lincoln,Eastbound (into NY),2024-08-01,32.9,15.7
+Outerbridge,Westbound,2024-08-01,44.9,45.4
+Outerbridge,Eastbound (into NY),2024-08-01,47.9,48.7
+Bayonne,Westbound,2024-07-01,45.0,48.5
+Bayonne,Eastbound (into NY),2024-07-01,44.9,45.6
+Goethals,Westbound,2024-07-01,44.9,46.5
+Goethals,Eastbound (into NY),2024-07-01,44.9,43.0
+GWB,Westbound,2024-07-01,45.9,32.1
+GWB,Eastbound (into NY),2024-07-01,46.1,21.6
+Holland,Westbound,2024-07-01,32.0,21.0
+Holland,Eastbound (into NY),2024-07-01,34.9,26.6
+Lincoln,Westbound,2024-07-01,40.0,23.5
+Lincoln,Eastbound (into NY),2024-07-01,32.9,16.4
+Outerbridge,Westbound,2024-07-01,44.9,46.1
+Outerbridge,Eastbound (into NY),2024-07-01,47.9,49.2
+Bayonne,Westbound,2024-06-01,45.0,48.5
+Bayonne,Eastbound (into NY),2024-06-01,44.9,46.6
+Goethals,Westbound,2024-06-01,44.9,45.0
+Goethals,Eastbound (into NY),2024-06-01,44.9,41.6
+GWB,Westbound,2024-06-01,45.9,31.3
+GWB,Eastbound (into NY),2024-06-01,46.1,19.7
+Holland,Westbound,2024-06-01,32.0,20.9
+Holland,Eastbound (into NY),2024-06-01,34.9,23.1
+Lincoln,Westbound,2024-06-01,40.0,22.4
+Lincoln,Eastbound (into NY),2024-06-01,32.9,13.8
+Outerbridge,Westbound,2024-06-01,44.9,45.1
+Outerbridge,Eastbound (into NY),2024-06-01,47.9,48.5
+Bayonne,Westbound,2024-05-01,45.0,48.5
+Bayonne,Eastbound (into NY),2024-05-01,44.9,47.0
+Goethals,Westbound,2024-05-01,44.9,47.2
+Goethals,Eastbound (into NY),2024-05-01,44.9,44.0
+GWB,Westbound,2024-05-01,45.9,31.8
+GWB,Eastbound (into NY),2024-05-01,46.1,19.0
+Holland,Westbound,2024-05-01,32.0,20.8
+Holland,Eastbound (into NY),2024-05-01,34.9,23.9
+Lincoln,Westbound,2024-05-01,40.0,22.9
+Lincoln,Eastbound (into NY),2024-05-01,32.9,14.6
+Outerbridge,Westbound,2024-05-01,44.9,46.8
+Outerbridge,Eastbound (into NY),2024-05-01,47.9,48.6
+Bayonne,Westbound,2024-04-01,45.0,48.0
+Bayonne,Eastbound (into NY),2024-04-01,44.9,46.9
+Goethals,Westbound,2024-04-01,44.9,46.2
+Goethals,Eastbound (into NY),2024-04-01,44.9,42.6
+GWB,Westbound,2024-04-01,45.9,32.4
+GWB,Eastbound (into NY),2024-04-01,46.1,21.4
+Holland,Westbound,2024-04-01,32.0,22.6
+Holland,Eastbound (into NY),2024-04-01,34.9,26.6
+Lincoln,Westbound,2024-04-01,40.0,24.6
+Lincoln,Eastbound (into NY),2024-04-01,32.9,17.4
+Outerbridge,Westbound,2024-04-01,44.9,47.3
+Outerbridge,Eastbound (into NY),2024-04-01,47.9,49.1
+Bayonne,Westbound,2024-03-01,45.0,47.9
+Bayonne,Eastbound (into NY),2024-03-01,44.9,47.2
+Goethals,Westbound,2024-03-01,44.9,47.4
+Goethals,Eastbound (into NY),2024-03-01,44.9,41.1
+GWB,Westbound,2024-03-01,45.9,32.4
+GWB,Eastbound (into NY),2024-03-01,46.1,19.8
+Holland,Westbound,2024-03-01,32.0,22.9
+Holland,Eastbound (into NY),2024-03-01,34.9,26.6
+Lincoln,Westbound,2024-03-01,40.0,24.7
+Lincoln,Eastbound (into NY),2024-03-01,32.9,17.6
+Outerbridge,Westbound,2024-03-01,44.9,46.7
+Outerbridge,Eastbound (into NY),2024-03-01,47.9,49.1
+Bayonne,Westbound,2024-02-01,45.0,47.8
+Bayonne,Eastbound (into NY),2024-02-01,44.9,46.9
+Goethals,Westbound,2024-02-01,44.9,47.3
+Goethals,Eastbound (into NY),2024-02-01,44.9,43.8
+GWB,Westbound,2024-02-01,45.9,32.2
+GWB,Eastbound (into NY),2024-02-01,46.1,22.5
+Holland,Westbound,2024-02-01,32.0,23.9
+Holland,Eastbound (into NY),2024-02-01,34.9,28.7
+Lincoln,Westbound,2024-02-01,40.0,25.5
+Lincoln,Eastbound (into NY),2024-02-01,32.9,19.7
+Outerbridge,Westbound,2024-02-01,44.9,47.5
+Outerbridge,Eastbound (into NY),2024-02-01,47.9,49.4
+Outerbridge,Eastbound (into NY),2024-01-01,47.9,48.6
+Bayonne,Westbound,2024-01-01,45.0,47.8
+Bayonne,Eastbound (into NY),2024-01-01,44.9,46.4
+Goethals,Westbound,2024-01-01,44.9,47.2
+Goethals,Eastbound (into NY),2024-01-01,44.9,46.0
+GWB,Westbound,2024-01-01,45.9,34.5
+GWB,Eastbound (into NY),2024-01-01,46.05,25.6
+Holland,Westbound,2024-01-01,32.0,25.0
+Holland,Eastbound (into NY),2024-01-01,34.9,29.4
+Lincoln,Westbound,2024-01-01,40.0,26.8
+Lincoln,Eastbound (into NY),2024-01-01,32.9,21.0
+Outerbridge,Westbound,2024-01-01,44.9,47.1
+Bayonne,Eastbound (into NY),2025-04-01,44.9,47.3
+Bayonne,Westbound,2025-04-01,45.0,48.6
+Goethals,Eastbound (into NY),2025-04-01,44.9,43.2
+Goethals,Westbound,2025-04-01,44.9,46.9
+GWB,Eastbound (into NY),2025-04-01,46.1,22.8
+GWB,Westbound,2025-04-01,45.9,30.8
+Holland,Eastbound (into NY),2025-04-01,34.9,29.5
+Holland,Westbound,2025-04-01,32.0,22.8
+Lincoln,Eastbound (into NY),2025-04-01,32.9,19.0
+Lincoln,Westbound,2025-04-01,40.0,25.1
+Outerbridge,Eastbound (into NY),2025-04-01,47.9,48.5
+Outerbridge,Westbound,2025-04-01,44.9,46.7

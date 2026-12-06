@@ -1,0 +1,14 @@
+GOAL 5 - FORECAST: KEY NUMBERS (Jaswanth)
+=========================================
+
+Winning model from PPR2: LastValueNaive (re-used with the exact same settings).
+History: Jan 2013 - May 2025 (149 months). Forecast: 67 months to Dec 2030.
+2026: 122.2 million (90% range 118.8 million - 125.2 million).
+2028: 122.2 million (90% range 118.8 million - 125.2 million).
+2030: 122.2 million (90% range 118.8 million - 125.2 million).
+By crossing in 2030: GWB 50.91M, Lincoln 18.27M, Holland 15.08M, Goethals 18.66M, Outerbridge 15.07M, Bayonne 4.16M
+Change vs 2024 actual: GWB +1.3%, Lincoln -3.9%, Holland -4.6%, Goethals +2.6%, Outerbridge +0.9%, Bayonne -1.3%
+CHECK: our 2025 total 122.0 million vs official 121.5 million -> error +0.40%.
+Error by crossing: GWB +0.4%, Lincoln +0.8%, Holland -1.4%, Goethals +1.1%, Outerbridge +1.0%, Bayonne -0.2%
+Pure out-of-sample test (Jun-Dec 2025, months the model never saw): forecast 73.5 million vs official 73.0 million -> error +0.66%.
+Busiest forecast month in 2030: month 8 (10.93M); quietest: month 2 (8.78M).

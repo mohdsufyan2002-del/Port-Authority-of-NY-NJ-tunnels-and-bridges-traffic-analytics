@@ -1,0 +1,11 @@
+variable,FACTOR,IMPORTANCE_PCT
+YEAR,Year,30.1
+FAC_G2,Crossing (facility),21.1
+IS_COVID_PERIOD,COVID period,19.5
+MONTH,Month,7.1
+WEEK_OF_YEAR,Week of year,6.7
+DAY_NAME,Day of week,3.9
+PRECIP_MM,Rain (mm),2.6
+TEMP_AVG_C,Temperature,2.5
+IS_WEEKEND,Weekend,2.2
+SNOW_MM,Snow (mm),1.3

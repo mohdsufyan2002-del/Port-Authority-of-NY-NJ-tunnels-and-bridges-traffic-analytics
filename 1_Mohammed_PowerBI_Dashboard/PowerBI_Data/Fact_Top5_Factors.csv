@@ -1,0 +1,6 @@
+Factor,Comparison,Values,Size of effect (%)
+1. Year (long-term level),Lowest full year vs highest full year,2020: 97.8 million vs 2023: 122.6 million,-20.2
+2. Facility (which crossing),"Busiest vs smallest crossing, vehicles per day","GWB 138,554/day vs Bayonne 8,920/day",-93.6
+3. COVID period,Avg per day 16 Mar-31 Dec 2020 vs same dates 2019,"255,528 vs 342,242",-25.3
+4. Week of the year (seasonality),"Quietest vs busiest week, vehicles per day","week 1: 282,648 vs week 25: 348,621",-18.9
+5. Day of the week,"Quietest vs busiest weekday, vehicles per day","Tuesday: 317,700 vs Friday: 336,273",-5.5

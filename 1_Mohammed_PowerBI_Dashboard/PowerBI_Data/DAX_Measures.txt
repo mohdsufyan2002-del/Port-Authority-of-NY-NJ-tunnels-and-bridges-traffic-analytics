@@ -1,0 +1,165 @@
+DAX MEASURES - Port Authority dashboard (copy one block at a time into New measure)
+All measures live in the table _Measures. Name = exactly the text before the '='.
+
+---------- Core ----------
+
+-- 1. Format: Whole number, thousands separator
+Vehicles =
+SUM ( Fact_Daily[TOTAL] )
+
+-- 2. Format: Decimal, 2 places
+Vehicles (M) =
+DIVIDE ( [Vehicles], 1000000 )
+
+-- 3. Format: Whole number, thousands separator
+Violations =
+SUM ( Fact_Daily[VIOLATION] )
+
+-- 4. Format: Decimal, 2 places
+Violations (M) =
+DIVIDE ( [Violations], 1000000 )
+
+-- 5. Format: Percentage, 2 places
+Violation Rate % =
+DIVIDE ( [Violations], [Vehicles] )
+
+-- 6. Format: Whole number, thousands separator
+Avg Vehicles per Day =
+AVERAGEX ( VALUES ( Dim_Date[DATE] ), CALCULATE ( [Vehicles], Fact_Daily[VALID_DAY] = 1 ) )
+
+-- 7. Format: Decimal, 2 places
+2024 Vehicles (M) =
+CALCULATE ( [Vehicles (M)], Dim_Date[YEAR] = 2024 )
+
+-- 8. Format: Percentage, 2 places
+2024 Violation Rate % =
+CALCULATE ( [Violation Rate %], Dim_Date[YEAR] = 2024 )
+
+-- 9. Format: Whole number
+Cars =
+SUM ( Fact_Daily[Autos] )
+
+-- 10. Format: Whole number
+Small Trucks =
+SUM ( Fact_Daily[Small_T] )
+
+-- 11. Format: Whole number
+Large Trucks =
+SUM ( Fact_Daily[Large_T] )
+
+-- 12. Format: Whole number
+Buses =
+SUM ( Fact_Daily[Buses] )
+
+-- 13. Format: Decimal, 2 places
+Monthly Vehicles (M) =
+DIVIDE ( SUM ( Fact_Actual_Monthly[ACTUAL] ), 1000000 )
+
+---------- Hours (Fact_HourProfile) ----------
+
+-- 14. Format: Whole number, thousands separator
+Avg Vehicles per Hour =
+SUMX ( VALUES ( Dim_Facility[FAC_G2] ), DIVIDE ( CALCULATE ( SUM ( Fact_HourProfile[VEHICLES] ) ), CALCULATE ( SUM ( Fact_HourProfile[DAYS] ) ) ) )
+
+-- 15. Format: Decimal, 1 place
+Avg Vehicles per Hour (K) =
+DIVIDE ( [Avg Vehicles per Hour], 1000 )
+
+-- 16. Format: Percentage, 2 places
+Violation Rate by Hour % =
+DIVIDE ( SUM ( Fact_HourProfile[VIOLATIONS] ), SUM ( Fact_HourProfile[VEHICLES] ) )
+
+---------- Holidays, events, weather ----------
+
+-- 17. Format: Percentage, 1 place
+Holiday Effect % =
+DIVIDE ( SUM ( Fact_HolidayEffect[VEHICLES] ), SUM ( Fact_HolidayEffect[NORMAL_DAY] ) ) - 1
+
+-- 18. Format: Percentage, 1 place
+Event Effect % =
+DIVIDE ( SUM ( Fact_EventEffect[VEHICLES] ), SUM ( Fact_EventEffect[NORMAL_DAY] ) ) - 1
+
+-- 19. Format: Percentage, 1 place
+Weather Effect % =
+DIVIDE ( SUM ( Fact_WeatherEffect[VEHICLES] ), SUM ( Fact_WeatherEffect[DRY_BASE] ) ) - 1
+
+---------- Congestion pricing (Q4) ----------
+
+-- 20. Format: Decimal, 2 places
+Official 2024 (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Official_Monthly_2024_2025[VEHICLES] ), Fact_Official_Monthly_2024_2025[YEAR] = 2024 ), 1000000 )
+
+-- 21. Format: Decimal, 2 places
+Official 2025 (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Official_Monthly_2024_2025[VEHICLES] ), Fact_Official_Monthly_2024_2025[YEAR] = 2025 ), 1000000 )
+
+-- 22. Format: Percentage, 2 places
+Official Change % =
+DIVIDE ( [Official 2025 (M)], [Official 2024 (M)] ) - 1
+
+-- 23. Format: Whole number
+Avg per Day 5 Jan-31 May 2024 =
+CALCULATE ( [Avg Vehicles per Day], DATESBETWEEN ( Dim_Date[DATE], DATE ( 2024, 1, 5 ), DATE ( 2024, 5, 31 ) ) )
+
+-- 24. Format: Whole number
+Avg per Day 5 Jan-31 May 2025 =
+CALCULATE ( [Avg Vehicles per Day], DATESBETWEEN ( Dim_Date[DATE], DATE ( 2025, 1, 5 ), DATE ( 2025, 5, 31 ) ) )
+
+-- 25. Format: Percentage, 1 place
+Our Data Change % =
+DIVIDE ( [Avg per Day 5 Jan-31 May 2025], [Avg per Day 5 Jan-31 May 2024] ) - 1
+
+-- 26. Format: Decimal, 1 place
+Speed Jan-Apr 2024 =
+CALCULATE ( AVERAGE ( Fact_Speed[Avg_Speed] ), YEAR ( Fact_Speed[MONTH_START] ) = 2024, MONTH ( Fact_Speed[MONTH_START] ) <= 4 )
+
+-- 27. Format: Decimal, 1 place
+Speed Jan-Apr 2025 =
+CALCULATE ( AVERAGE ( Fact_Speed[Avg_Speed] ), YEAR ( Fact_Speed[MONTH_START] ) = 2025, MONTH ( Fact_Speed[MONTH_START] ) <= 4 )
+
+-- 28. Format: Percentage, 1 place
+Speed Change % =
+DIVIDE ( [Speed Jan-Apr 2025], [Speed Jan-Apr 2024] ) - 1
+
+-- 29. Format: Whole number
+Bus Terminal Passengers Jan-May 2024 =
+CALCULATE ( AVERAGE ( Fact_BusTerminal[Volume_Passenger] ), YEAR ( Fact_BusTerminal[Start_Date] ) = 2024, MONTH ( Fact_BusTerminal[Start_Date] ) <= 5 )
+
+-- 30. Format: Whole number
+Bus Terminal Passengers Jan-May 2025 =
+CALCULATE ( AVERAGE ( Fact_BusTerminal[Volume_Passenger] ), YEAR ( Fact_BusTerminal[Start_Date] ) = 2025, MONTH ( Fact_BusTerminal[Start_Date] ) <= 5 )
+
+-- 31. Format: Percentage, 1 place
+Bus Terminal Change % =
+DIVIDE ( [Bus Terminal Passengers Jan-May 2025], [Bus Terminal Passengers Jan-May 2024] ) - 1
+
+---------- Forecast (Q5) ----------
+
+-- 32. Format: Decimal, 1 place
+Annual Actual (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Forecast_Annual[ALL_FACILITIES] ), Fact_Forecast_Annual[TYPE] = "Actual" ), 1000000 )
+
+-- 33. Format: Decimal, 1 place
+Annual Forecast (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Forecast_Annual[ALL_FACILITIES] ), Fact_Forecast_Annual[TYPE] <> "Actual" ), 1000000 )
+
+-- 34. Format: Decimal, 1 place
+Low 90% (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Forecast_Annual[LOW_90] ), Fact_Forecast_Annual[TYPE] <> "Actual" ), 1000000 )
+
+-- 35. Format: Decimal, 1 place
+High 90% (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Forecast_Annual[HIGH_90] ), Fact_Forecast_Annual[TYPE] <> "Actual" ), 1000000 )
+
+-- 36. Format: Decimal, 1 place
+Forecast 2030 (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Forecast_Annual[ALL_FACILITIES] ), Fact_Forecast_Annual[YEAR] = 2030 ), 1000000 )
+
+-- 37. Format: Decimal, 2 places
+Forecast 2030 by Crossing (M) =
+DIVIDE ( CALCULATE ( SUM ( Fact_Forecast_Monthly[FORECAST] ), YEAR ( Fact_Forecast_Monthly[MONTH_START] ) = 2030 ), 1000000 )
+
+-- 38. Format: Percentage, 2 places
+Forecast Error 2025 % =
+DIVIDE ( CALCULATE ( SUM ( Fact_Forecast_Annual[ALL_FACILITIES] ), Fact_Forecast_Annual[YEAR] = 2025 ), CALCULATE ( SUM ( Fact_Official_Monthly_2024_2025[VEHICLES] ), Fact_Official_Monthly_2024_2025[YEAR] = 2025, REMOVEFILTERS ( Dim_Facility ) ) ) - 1
+

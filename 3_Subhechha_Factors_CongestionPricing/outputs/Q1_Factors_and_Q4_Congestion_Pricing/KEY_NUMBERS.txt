@@ -1,0 +1,36 @@
+GOAL 1 + GOAL 4 - FACTORS AND CONGESTION PRICING: KEY NUMBERS (Subhechha)
+=========================================================================
+
+1. Year (long-term level): Lowest full year vs highest full year: 2020: 97.8 million vs 2023: 122.6 million -> -20.2%
+2. Facility (which crossing): Busiest vs smallest crossing, vehicles per day: GWB 138,554/day vs Bayonne 8,920/day -> -93.6%
+3. COVID period: Avg per day 16 Mar-31 Dec 2020 vs same dates 2019: 255,528 vs 342,242 -> -25.3%
+4. Week of the year (seasonality): Quietest vs busiest week, vehicles per day: week 1: 282,648 vs week 25: 348,621 -> -18.9%
+5. Day of the week: Quietest vs busiest weekday, vehicles per day: Tuesday: 317,700 vs Friday: 336,273 -> -5.5%
+Worst COVID month: April 2020 averaged 132,167 vehicles/day vs 336,178 in April 2019 (-60.7%).
+Weather vs dry days: Heavy snow (50 mm+) -32.1% (42 days); Light snow -7.6% (81 days); Heavy rain (10 mm+) -4.3% (412 days); Freezing dry day -1.9% (128 days); Light rain -1.4% (872 days); Hot dry day (32C+) +0.1% (139 days)
+Heavy snow by crossing: GWB -33.2%, Lincoln -28.3%, Holland -29.5%, Goethals -32.2%, Outerbridge -35.6%, Bayonne -32.8%
+Our data, avg vehicles/day 5 Jan-31 May 2025 vs 2024: GWB +0.9%, Lincoln -6.0%, Holland -4.6%, Goethals +2.5%, Outerbridge +0.8%, Bayonne -0.8%
+OFFICIAL full year 2025 vs 2024 (all 6): 121.5 million vs 122.4 million (-0.77%).
+OFFICIAL by crossing: GWB +1.0% (+509,967), Lincoln -5.5% (-1,044,156), Holland -3.2% (-507,498), Goethals +1.5% (+270,299), Outerbridge -0.5% (-73,915), Bayonne -2.3% (-96,786)
+GWB - Overnight (75% lower toll): +1.6% per day (5 Jan-31 May 2025 vs 2024)
+GWB - Peak toll hours: +0.8% per day (5 Jan-31 May 2025 vs 2024)
+Holland - Overnight (75% lower toll): -0.2% per day (5 Jan-31 May 2025 vs 2024)
+Holland - Peak toll hours: -5.9% per day (5 Jan-31 May 2025 vs 2024)
+Lincoln - Overnight (75% lower toll): -4.0% per day (5 Jan-31 May 2025 vs 2024)
+Lincoln - Peak toll hours: -6.4% per day (5 Jan-31 May 2025 vs 2024)
+GWB vehicle types 2025 vs 2024: autos +0.8%, small trucks +0.2%, large trucks +4.0%, buses +1.3%
+Holland vehicle types 2025 vs 2024: autos -4.7%, small trucks -1.7%, large trucks -10.3%, buses +3.5%
+Lincoln vehicle types 2025 vs 2024: autos -7.0%, small trucks +1.3%, large trucks -7.6%, buses +0.0%
+Speed GWB EB: 22.3 -> 27.2 mph (+21.7%)
+Speed GWB WB: 32.9 -> 32.0 mph (-2.7%)
+Speed Lincoln EB: 18.9 -> 21.0 mph (+11.1%)
+Speed Lincoln WB: 25.4 -> 26.6 mph (+4.8%)
+Speed Holland EB: 27.8 -> 31.2 mph (+12.0%)
+Speed Holland WB: 23.6 -> 24.6 mph (+4.2%)
+Speed Goethals EB: 43.4 -> 45.6 mph (+5.1%)
+Speed Goethals WB: 47.0 -> 47.1 mph (+0.2%)
+Speed Outerbridge EB: 49.0 -> 49.0 mph (-0.1%)
+Speed Outerbridge WB: 47.1 -> 46.9 mph (-0.6%)
+Speed Bayonne EB: 46.9 -> 47.2 mph (+0.7%)
+Speed Bayonne WB: 47.9 -> 48.5 mph (+1.4%)
+Bus Terminal, Jan-May average per sampled day: passengers 92,717 (2024) -> 98,223 (2025), +5.9%; buses +1.4%.

@@ -1,0 +1,4 @@
+POWER BI TABLES - CHECK NUMBERS
+===============================
+
+CHECK 2024 total vehicles = 122,424,494 (should be about 122.4 million); violations = 4,296,383 (3.51%).

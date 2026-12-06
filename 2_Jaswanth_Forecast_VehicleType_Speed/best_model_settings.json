@@ -1,0 +1,7 @@
+{
+  "source": "Jaswanth's PPR2 AutoTS run (Jaswanth_AutoML_output.html): 4,442 models compared, seed 6625, ensemble=None",
+  "winning_model": "LastValueNaive",
+  "validation_smape_pct": 2.38,
+  "hyperparameters": {},
+  "transformations": {"fillna": "ffill", "transformations": {"0": "SeasonalDifference", "1": "Slice", "2": "PowerTransformer", "3": "AlignLastValue"}, "transformation_params": {"0": {"lag_1": 12, "method": "Median"}, "1": {"method": 0.2}, "2": {}, "3": {"rows": 2, "lag": 1, "method": "additive", "strength": 1.0, "first_value_only": false, "threshold": null, "threshold_method": "max", "mean_type": "arithmetic"}}}
+}

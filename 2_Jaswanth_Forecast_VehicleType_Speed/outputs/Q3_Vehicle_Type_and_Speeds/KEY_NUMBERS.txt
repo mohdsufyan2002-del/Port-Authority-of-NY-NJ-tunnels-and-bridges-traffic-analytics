@@ -1,0 +1,20 @@
+GOAL 3 - VEHICLE TYPE AND SPEEDS: KEY NUMBERS (Jaswanth)
+========================================================
+
+2024 mix: cars 91.2%, small trucks 3.7%, large trucks 3.3%, buses 1.7%.
+Trucks (small+large) 2024: 8.61M vs 2013: 7.29M. Buses 2024: 2.11M vs 2019: 2.94M.
+Truck share by crossing 2024: GWB 8.9%, Lincoln 5.7%, Holland 2.9%, Goethals 9.2%, Outerbridge 4.6%, Bayonne 5.5%; bus share: GWB 0.5%, Lincoln 8.7%, Holland 0.4%, Goethals 0.6%, Outerbridge 0.1%, Bayonne 0.5%
+2020 vs 2019 by type: Cars -20.4%, Small trucks -11.2%, Large trucks +1.1%, Buses -38.5% (trucks kept moving during COVID; buses collapsed).
+Cars: busiest weekday Saturday, quietest Tuesday (-13%); weekday peak hour 6:00.
+Small trucks: busiest weekday Wednesday, quietest Sunday (-79%); weekday peak hour 6:00.
+Large trucks: busiest weekday Wednesday, quietest Sunday (-71%); weekday peak hour 5:00.
+Buses: busiest weekday Friday, quietest Sunday (-53%); weekday peak hour 8:00.
+Busiest month by type: Cars Aug, Small trucks Oct, Large trucks May, Buses Jun
+GWB: EB 22.7 mph, WB 32.0 mph, free-flow 46.1 mph.
+Lincoln: EB 17.8 mph, WB 24.8 mph, free-flow 32.9 mph.
+Holland: EB 27.5 mph, WB 22.8 mph, free-flow 34.9 mph.
+Goethals: EB 43.1 mph, WB 46.8 mph, free-flow 44.9 mph.
+Outerbridge: EB 48.7 mph, WB 46.5 mph, free-flow 47.9 mph.
+Bayonne: EB 46.9 mph, WB 48.4 mph, free-flow 44.9 mph.
+2024 speed by season (both directions): GWB slowest in Summer (25.6) / fastest in Winter (28.7); Lincoln slowest in Summer (19.1) / fastest in Winter (23.2); Holland slowest in Summer (23.0) / fastest in Winter (26.8); Goethals slowest in Fall (43.4) / fastest in Winter (46.1); Outerbridge slowest in Fall (46.9) / fastest in Winter (48.1); Bayonne slowest in Winter (47.2) / fastest in Fall (48.1)
+Monthly correlation speed vs traffic (negative = busier months are slower): GWB -0.72, Lincoln -0.96, Holland -0.96, Goethals -0.57, Outerbridge -0.70, Bayonne 0.26 (only 16 months - indicative).

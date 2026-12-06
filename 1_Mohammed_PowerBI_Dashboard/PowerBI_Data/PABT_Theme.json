@@ -1,0 +1,41 @@
+{
+  "name": "PANYNJ Group 2",
+  "dataColors": [
+    "#1F3864",
+    "#C00000",
+    "#ED7D31",
+    "#2E8B57",
+    "#7030A0",
+    "#4BACC6",
+    "#7F7F7F",
+    "#BF9000"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#262626",
+  "tableAccent": "#1F3864",
+  "good": "#2E8B57",
+  "bad": "#C00000",
+  "neutral": "#BF9000",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#1F3864"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#1F3864"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#262626"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26,
+      "color": "#1F3864"
+    }
+  }
+}
