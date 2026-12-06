@@ -1,0 +1,26 @@
+GOAL 3 - BUSIEST TIMES: KEY NUMBERS (Zadid)
+===========================================
+
+Busiest full year: 2023 with 122.6 million vehicles; quietest: 2020 (97.8 million, COVID). 2024: 122.4 million; 2019 (pre-COVID): 122.2 million. Change 2013->2024: +5.8%.
+Share of 2024 traffic: GWB 41.0%, Lincoln 15.5%, Holland 12.9%, Goethals 14.9%, Outerbridge 12.2%, Bayonne 3.4%
+Busiest month (system): Aug (345,526 vehicles/day); quietest: Jan (290,030/day) -> 19.1% more traffic in the busiest month.
+Busiest month by crossing: GWB Aug, Lincoln Jun, Holland Jun, Goethals Aug, Outerbridge Jun, Bayonne Jun
+Average vehicles per day by season: Winter 305,195, Spring 326,898, Summer 343,882, Fall 330,775
+Busiest week of the year: week 25 (348,621/day); quietest: week 1 (282,648/day).
+Busiest weekday (system): Friday (336,273/day); quietest: Tuesday (317,700/day).
+Busiest weekday by crossing: GWB Friday, Lincoln Thursday, Holland Friday, Goethals Friday, Outerbridge Sunday, Bayonne Friday
+Weekday peak hour: 6:00-7:00 (22,366 vehicles/hour, 6.9% of the day). Weekend peak: 17:00 (20,511/hour). Quietest hour: 2:00.
+Weekday peak hour by crossing: GWB 6:00, Lincoln 6:00, Holland 6:00, Goethals 17:00, Outerbridge 17:00, Bayonne 17:00
+Weekday AM peak 6-10 am carries 24.6% of daily traffic; PM peak 4-8 pm carries 21.6% (note: tolls/counts are EASTBOUND only, i.e., into New York).
+Five busiest day-hours of the week: Wednesday 6:00 (22,914); Tuesday 6:00 (22,844); Thursday 6:00 (22,585); Friday 6:00 (21,753); Monday 6:00 (21,734)
+Busiest single day on record: Sun 16 Jun 2024 (382,569 vehicles). Busiest single hour: Thu 31 May 2018 at 6:00 (25,639).
+Quietest non-COVID day: Sat 23 Jan 2016 (28,703; snow 693.0 mm).
+Quietest holiday: Independence Day (-16.1%); 2nd: New Year's Day (-12.2%). Busiest holiday-related day: Columbus Day (+9.0%).
+Super Bowl XLVIII (MetLife): all crossings -12.9%; biggest change at Lincoln (-22.1%).
+Pope Francis visit: all crossings -6.6%; biggest change at Lincoln (-20.1%).
+NYC Marathon: all crossings -6.0%; biggest change at Outerbridge (-18.6%).
+Five Boro Bike Tour: all crossings -1.8%; biggest change at Bayonne (+5.5%).
+UN General Assembly week: all crossings -0.7%; biggest change at Holland (-0.8%).
+St. Patrick's Day Parade: all crossings -0.6%; biggest change at Lincoln (-4.4%).
+NYC Pride March: all crossings +0.2%; biggest change at Bayonne (+11.0%).
+Puerto Rican Day Parade: all crossings +0.8%; biggest change at Holland (+2.8%).

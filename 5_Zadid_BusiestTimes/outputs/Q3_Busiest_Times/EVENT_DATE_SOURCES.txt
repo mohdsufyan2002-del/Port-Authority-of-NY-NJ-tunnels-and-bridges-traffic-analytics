@@ -1,0 +1,35 @@
+NYC EVENT DATES AND SOURCES (used in Q3, Figure 4.9 and the Power BI table Fact_EventEffect)
+======================================================================================
+
+UN General Assembly High-Level Week
+  Dates: First 5 days of the general debate (Tue-Sat). Opening days: 24 Sep 2013, 24 Sep 2014, 28 Sep 2015, 20 Sep 2016, 19 Sep 2017, 25 Sep 2018, 24 Sep 2019, 21 Sep 2021, 20 Sep 2022, 19 Sep 2023, 24 Sep 2024. 2020 left out (held online).
+  Source: United Nations Secretariat notes A/INF/67/1 and A/INF/69/1 (opening dates of the general debate); UN President of the General Assembly pages for the 69th (2014) and 70th (2015) sessions; UN 'High-level meetings' pages for the 76th (2021) and 79th (2024) sessions.
+
+NYC Marathon
+  Dates: First Sunday of November. 2020 left out (cancelled, run online).
+  Source: New York Road Runners (NYRR), TCS New York City Marathon race history.
+
+St. Patrick's Day Parade
+  Dates: 17 March; 16 March when the 17th is a Sunday (2013, 2019, 2024). 2020 and 2021 left out (no march).
+  Source: NYC St. Patrick's Day Parade, Inc. (nycstpatricksparade.org); Associated Press, 16 Mar 2024.
+
+NYC Pride March
+  Dates: Last Sunday of June. 2020 and 2021 left out (cancelled / mostly online).
+  Source: Heritage of Pride (nycpride.org); Associated Press and VOA News, 27 Jun 2021.
+
+Puerto Rican Day Parade
+  Dates: Second Sunday of June. 2020 and 2021 left out (TV special only, no march).
+  Source: National Puerto Rican Day Parade, Inc. (nprdpinc.org); WABC-TV, 14 Jun 2020 and 13 Jun 2021.
+
+TD Five Boro Bike Tour
+  Dates: First Sunday of May. 2020 left out (cancelled). 2021 held Sunday 29 Aug (moved for COVID to 22 Aug, then one week later for Tropical Storm Henri).
+  Source: Bike New York press releases (bike.nyc); NBC New York, Aug 2021.
+
+Super Bowl XLVIII
+  Dates: Sunday 2 Feb 2014, MetLife Stadium, East Rutherford, NJ.
+  Source: National Football League (NFL.com), Super Bowl XLVIII game record.
+
+Pope Francis visit
+  Dates: 24-25 Sep 2015 (arrived JFK 5 pm on the 24th; left JFK 8:40 am on the 26th, so the 26th is not counted).
+  Source: United States Conference of Catholic Bishops (USCCB), official schedule of the 2015 Papal visit.
+

@@ -1,0 +1,23 @@
+GOAL 2 - TOLL VIOLATORS: KEY NUMBERS (Adeniyi)
+==============================================
+
+Total recorded toll violations Jan 2013 - May 2025: 81,105,494 of 1,454,450,250 vehicles (5.58%).
+Peak year: 2020 with 12,740,778 violations (13.02%). 2024: 4,296,383 (3.51%). 2013: 2,979,380 (2.58%). Jan-May 2025: 1,978,466 (4.08%).
+Average per day in 2024: 11,739 violations a day.
+Ten months with the most violations: Aug 2020 (1,538,917, 16.2%); Jul 2020 (1,482,821, 16.4%); Sep 2020 (1,429,618, 15.7%); Oct 2020 (1,409,763, 15.1%); Jun 2020 (1,258,309, 16.1%); Jun 2022 (1,120,210, 10.6%); Nov 2020 (1,087,880, 12.8%); Jul 2021 (1,084,477, 10.2%); May 2022 (1,079,389, 10.2%); Aug 2021 (1,065,598, 10.0%)
+Across all years the month with the most violations is Jul and the highest rate is in Jul.
+Average violations per week: 125,163 (2024: 82,080). Highest week: week 34 of 2020 (354,676).
+By crossing (total, rate): GWB 42.1M (6.81%); Lincoln 13.1M (5.72%); Holland 8.9M (4.80%); Goethals 8.2M (4.06%); Outerbridge 6.9M (3.82%); Bayonne 1.9M (4.87%)
+By group: GWB 42.1M (6.81%); SIB 17.0M (4.03%); Tunnels 22.0M (5.31%)
+2024 rate by crossing: GWB 3.84%, Lincoln 3.17%, Holland 3.94%, Goethals 3.41%, Outerbridge 2.47%, Bayonne 3.56%
+Bayonne: cashless from 2017-02-15; rate 2.74% the year before -> 12.80% first year after -> 13.48% second year.
+Outerbridge: cashless from 2019-04-15; rate 6.41% the year before -> 2.61% first year after -> 2.81% second year.
+Goethals: cashless from 2019-09-30; rate 6.93% the year before -> 3.61% first year after -> 3.96% second year.
+Holland: cashless from 2020-12-23; rate 17.97% the year before -> 3.60% first year after -> 4.08% second year.
+GWB: cashless from 2022-07-10; rate 16.15% the year before -> 4.31% first year after -> 3.72% second year.
+Lincoln: cashless from 2022-12-11; rate 11.60% the year before -> 3.09% first year after -> 3.16% second year.
+Most violations on Friday (12,132,168); highest rate on Monday (5.78%).
+Most violations in the 18:00 hour (4,521,822); highest rate at 2:00 (8.21%).
+Rate by traffic level of the hour: Quietest 25% 7.82% (8.8M); Quiet-mid 25% 6.33% (19.9M); Busy-mid 25% 5.44% (24.4M); Busiest 25% 4.83% (28.0M)
+Correlation between daily traffic and daily violations: -0.01.
+ILLUSTRATIVE ONLY: 4,296,383 violations in 2024 x $16.06 = $69.0 million of tolls at risk if none were later collected (2025 E-ZPass peak car toll; the data does not show how many violations were later collected; trucks and Tolls-by-Mail pay more).
